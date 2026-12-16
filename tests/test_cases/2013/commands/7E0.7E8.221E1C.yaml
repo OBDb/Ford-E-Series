@@ -1,11 +1,17 @@
 command_id: 7E0.7E8.221E1C
 test_cases:
 - expected_values:
+    ESERIES_TOT: 10.8125
+  response: 7E805621E1C00AD
+- expected_values:
+    ESERIES_TOT: 32.3125
+  response: 7E805621E1C0205
+- expected_values:
     ESERIES_TOT: 33.0625
   response: 7E805621E1C0211
 - expected_values:
-    ESERIES_TOT: 43.625
-  response: 7E805621E1C02BA
+    ESERIES_TOT: 47.9375
+  response: 7E805621E1C02FF
 - expected_values:
     ESERIES_TOT: 55.125
   response: 7E805621E1C0372

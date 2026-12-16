@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F41F
 test_cases:
 - expected_values:
-    ESERIES_RUN_TIME: 185
-  response: 7E80562F41F00B9
+    ESERIES_RUN_TIME: 141
+  response: 7E80562F41F008D
 - expected_values:
     ESERIES_RUN_TIME: 1271
   response: 7E80562F41F04F7

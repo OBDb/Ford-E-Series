@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221126
 test_cases:
 - expected_values:
+    ESERIES_ERT: 141
+  response: 7E8046211268D
+- expected_values:
     ESERIES_ERT: 202
   response: 7E804621126CA
 - expected_values:
