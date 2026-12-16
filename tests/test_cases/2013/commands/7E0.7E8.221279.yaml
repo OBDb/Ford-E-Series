@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ESERIES_IAT_SENS_V: 3.48485
   response: 7E80562127902C9
+- expected_values:
+    ESERIES_IAT_SENS_V: 3.78788
+  response: '7E8056212790307'

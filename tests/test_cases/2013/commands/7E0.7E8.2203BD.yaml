@@ -1,11 +1,8 @@
 command_id: 7E0.7E8.2203BD
 test_cases:
 - expected_values:
-    ESERIES_CL_LC: 0.00818
-  response: 7E8056203BD0043
-- expected_values:
-    ESERIES_CL_LC: 0.03345
-  response: 7E8056203BD0112
+    ESERIES_CL_LC: 0
+  response: 7E8056203BD0000
 - expected_values:
     ESERIES_CL_LC: -0.03381
   response: 7E8056203BDFEEB

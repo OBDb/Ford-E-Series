@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F405
 test_cases:
 - expected_values:
+    ESERIES_CYL_HEAD_T_7E0_2: 72
+  response: 7E80462F40570
+- expected_values:
     ESERIES_CYL_HEAD_T_7E0_2: 83
   response: 7E80462F4057B
 - expected_values:
