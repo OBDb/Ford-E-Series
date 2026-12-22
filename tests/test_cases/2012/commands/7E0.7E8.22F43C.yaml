@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    ESERIES_CAT_TEMP: 274.5
+  response: 7E80562F43C0C49
+- expected_values:
+    ESERIES_CAT_TEMP: 420.3
+  response: 7E80562F43C11FB
+- expected_values:
+    ESERIES_CAT_TEMP: 499
+  response: 7E80562F43C150E
+- expected_values:
+    ESERIES_CAT_TEMP: 601.6
+  response: 7E80562F43C1910
