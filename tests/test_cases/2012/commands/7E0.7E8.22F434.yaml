@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22F434
+test_cases:
+- expected_values:
+    ESERIES_AIR_FUEL_RAT: 0
+  response: 7E80762F43400008074
+- expected_values:
+    ESERIES_AIR_FUEL_RAT: 11.72146
+  response: 7E80762F434667B7F08
+- expected_values:
+    ESERIES_AIR_FUEL_RAT: 12.00159
+  response: 7E80762F43468EE7F26
+- expected_values:
+    ESERIES_AIR_FUEL_RAT: 14.29986
+  response: 7E80762F4347D067FDD
+- expected_values:
+    ESERIES_AIR_FUEL_RAT: 14.80116
+  response: 7E80762F43481688004
+- expected_values:
+    ESERIES_AIR_FUEL_RAT: 14.81233
+  response: 7E80762F43481818002

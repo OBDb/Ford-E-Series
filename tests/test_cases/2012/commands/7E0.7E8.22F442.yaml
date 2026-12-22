@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    ESERIES_BAT_V_7E0: 12.902
+  response: 7E80562F4423266
+- expected_values:
+    ESERIES_BAT_V_7E0: 14.279
+  response: 7E80562F44237C7
+- expected_values:
+    ESERIES_BAT_V_7E0: 14.33
+  response: 7E80562F44237FA
+- expected_values:
+    ESERIES_BAT_V_7E0: 14.355
+  response: 7E80562F4423813
+- expected_values:
+    ESERIES_BAT_V_7E0: 14.381
+  response: 7E80562F442382D
+- expected_values:
+    ESERIES_BAT_V_7E0: 14.406
+  response: 7E80562F4423846
+- expected_values:
+    ESERIES_BAT_V_7E0: 14.432
+  response: 7E80562F4423860
+- expected_values:
+    ESERIES_BAT_V_7E0: 14.457
+  response: 7E80562F4423879
+- expected_values:
+    ESERIES_BAT_V_7E0: 14.483
+  response: 7E80562F4423893

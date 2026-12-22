@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220388
+test_cases:
+- expected_values:
+    ESERIES_PCM_MISF_ACCEL_CYL2_NORM: 0.45312
+  response: 7E8046203881D
+- expected_values:
+    ESERIES_PCM_MISF_ACCEL_CYL2_NORM: 1.09375
+  response: '7E80462038846'

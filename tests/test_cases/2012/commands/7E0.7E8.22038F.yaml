@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22038F
+test_cases:
+- expected_values:
+    ESERIES_ECT: 5.92188
+  response: 7E80562038F017B
+- expected_values:
+    ESERIES_ECT: 44
+  response: 7E80562038F0B00
+- expected_values:
+    ESERIES_ECT: 51.57812
+  response: 7E80562038F0CE5
+- expected_values:
+    ESERIES_ECT: 57.28125
+  response: 7E80562038F0E52

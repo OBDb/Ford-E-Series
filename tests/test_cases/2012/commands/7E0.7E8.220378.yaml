@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220378
+test_cases:
+- expected_values:
+    ESERIES_GEN_CTRL: 21.27854
+  response: 7E8056203781B3C
+- expected_values:
+    ESERIES_GEN_CTRL: 24.02229
+  response: 7E8056203781EBF
+- expected_values:
+    ESERIES_GEN_CTRL: 52.93084
+  response: 7E80562037843BF

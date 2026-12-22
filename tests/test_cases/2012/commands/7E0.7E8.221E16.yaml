@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221E16
+test_cases:
+- expected_values:
+    ESERIES_AXLE_GEAR_RATIO_MEAS: 1.00049
+  response: 7E805621E161002
+- expected_values:
+    ESERIES_AXLE_GEAR_RATIO_MEAS: 1.00171
+  response: 7E805621E161007
+- expected_values:
+    ESERIES_AXLE_GEAR_RATIO_MEAS: 1.28125
+  response: 7E805621E161480
+- expected_values:
+    ESERIES_AXLE_GEAR_RATIO_MEAS: 1.55469
+  response: 7E805621E1618E0
+- expected_values:
+    ESERIES_AXLE_GEAR_RATIO_MEAS: 1.97803
+  response: 7E805621E161FA6
+- expected_values:
+    ESERIES_AXLE_GEAR_RATIO_MEAS: 2.38672
+  response: 7E805621E162630
+- expected_values:
+    ESERIES_AXLE_GEAR_RATIO_MEAS: 2.83838
+  response: 7E805621E162D6A
+- expected_values:
+    ESERIES_AXLE_GEAR_RATIO_MEAS: 2.83862
+  response: 7E805621E162D6B
+- expected_values:
+    ESERIES_AXLE_GEAR_RATIO_MEAS: 3.98999
+  response: 7E805621E163FD7

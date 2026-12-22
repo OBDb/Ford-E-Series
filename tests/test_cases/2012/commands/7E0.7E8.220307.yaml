@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220307
+test_cases:
+- expected_values:
+    ESERIES_LPFP_DUTY: 30.18799
+  response: 7E80562030726A4
+- expected_values:
+    ESERIES_LPFP_DUTY: 30.44434
+  response: 7E80562030726F8
+- expected_values:
+    ESERIES_LPFP_DUTY: 30.49927
+  response: 7E805620307270A
