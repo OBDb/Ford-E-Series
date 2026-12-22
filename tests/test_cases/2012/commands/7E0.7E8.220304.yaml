@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220304
 test_cases:
 - expected_values:
-    ESERIES_CMD_GEN_V: 14.60291
-  response: 7E80562030474E4
+    ESERIES_CMD_GEN_V: 14.53362
+  response: '7E8056203047456'
 - expected_values:
     ESERIES_CMD_GEN_V: 14.61316
   response: 7E80562030474F9

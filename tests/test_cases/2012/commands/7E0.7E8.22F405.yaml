@@ -4,5 +4,5 @@ test_cases:
     ESERIES_CYL_HEAD_T_7E0_2: 8
   response: 7E80462F40530
 - expected_values:
-    ESERIES_CYL_HEAD_T_7E0_2: 59
-  response: 7E80462F40563
+    ESERIES_CYL_HEAD_T_7E0_2: 92
+  response: 7E80462F40584

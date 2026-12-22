@@ -4,11 +4,11 @@ test_cases:
     ESERIES_PCM_CYL_HEAD_T_CORR: 7.04688
   response: 7E80562033401C3
 - expected_values:
-    ESERIES_PCM_CYL_HEAD_T_CORR: 44.26562
-  response: 7E8056203340B11
-- expected_values:
     ESERIES_PCM_CYL_HEAD_T_CORR: 59.95312
   response: 7E8056203340EFD
 - expected_values:
-    ESERIES_PCM_CYL_HEAD_T_CORR: 60.85938
-  response: 7E8056203340F37
+    ESERIES_PCM_CYL_HEAD_T_CORR: 88.125
+  response: '7E8056203341608'
+- expected_values:
+    ESERIES_PCM_CYL_HEAD_T_CORR: 92.17188
+  response: 7E805620334170B

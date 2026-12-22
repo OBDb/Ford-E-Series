@@ -9,3 +9,18 @@ test_cases:
 - expected_values:
     ESERIES_DIST_DTC_CLR: 12614
   response: 7E80562F4313146
+- expected_values:
+    ESERIES_DIST_DTC_CLR: 12617
+  response: 7E80562F4313149
+- expected_values:
+    ESERIES_DIST_DTC_CLR: 12618
+  response: 7E80562F431314A
+- expected_values:
+    ESERIES_DIST_DTC_CLR: 12619
+  response: 7E80562F431314B
+- expected_values:
+    ESERIES_DIST_DTC_CLR: 12620
+  response: 7E80562F431314C
+- expected_values:
+    ESERIES_DIST_DTC_CLR: 12621
+  response: 7E80562F431314D

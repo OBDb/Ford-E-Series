@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.22093C
 test_cases:
 - expected_values:
-    ESERIES_ETC_ANG_ACT: 4.92188
-  response: 7E80562093C09D8
+    ESERIES_ETC_ANG_ACT: 3.62305
+  response: 7E80562093C073F
 - expected_values:
-    ESERIES_ETC_ANG_ACT: 9.04297
-  response: 7E80562093C1216
+    ESERIES_ETC_ANG_ACT: 5.47266
+  response: 7E80562093C0AF2
 - expected_values:
-    ESERIES_ETC_ANG_ACT: 9.4707
-  response: 7E80562093C12F1
+    ESERIES_ETC_ANG_ACT: 5.52734
+  response: 7E80562093C0B0E
 - expected_values:
     ESERIES_ETC_ANG_ACT: 38.83008
   response: 7E80562093C4DA9

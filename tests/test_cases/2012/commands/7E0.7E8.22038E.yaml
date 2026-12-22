@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22038E
 test_cases:
 - expected_values:
+    ESERIES_EVAP_RAW: 2682
+  response: 7E80562038E0A7A
+- expected_values:
+    ESERIES_EVAP_RAW: 2712
+  response: 7E80562038E0A98
+- expected_values:
     ESERIES_EVAP_RAW: 2717
   response: 7E80562038E0A9D
 - expected_values:

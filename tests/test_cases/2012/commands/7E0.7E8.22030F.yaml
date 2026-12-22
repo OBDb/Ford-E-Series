@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ESERIES_CL: 1.06247
   response: 7E80562030F87FF
+- expected_values:
+    ESERIES_CL: 1.14127
+  response: 7E80562030F9215

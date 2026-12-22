@@ -7,8 +7,8 @@ test_cases:
     ESERIES_ECT: 44
   response: 7E80562038F0B00
 - expected_values:
-    ESERIES_ECT: 51.57812
-  response: 7E80562038F0CE5
+    ESERIES_ECT: 87.95312
+  response: 7E80562038F15FD
 - expected_values:
-    ESERIES_ECT: 57.28125
-  response: 7E80562038F0E52
+    ESERIES_ECT: 92.04688
+  response: 7E80562038F1703

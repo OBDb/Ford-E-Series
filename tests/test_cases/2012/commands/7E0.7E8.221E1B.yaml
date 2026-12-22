@@ -4,29 +4,5 @@ test_cases:
     ESERIES_ACT_OUTPUT_SHFT_SPD: 0
   response: 7E805621E1B0000
 - expected_values:
-    ESERIES_ACT_OUTPUT_SHFT_SPD: 167.5
-  response: 7E805621E1B029E
-- expected_values:
-    ESERIES_ACT_OUTPUT_SHFT_SPD: 287.25
-  response: 7E805621E1B047D
-- expected_values:
-    ESERIES_ACT_OUTPUT_SHFT_SPD: 460
-  response: 7E805621E1B0730
-- expected_values:
-    ESERIES_ACT_OUTPUT_SHFT_SPD: 530.5
-  response: 7E805621E1B084A
-- expected_values:
-    ESERIES_ACT_OUTPUT_SHFT_SPD: 628.5
-  response: 7E805621E1B09D2
-- expected_values:
-    ESERIES_ACT_OUTPUT_SHFT_SPD: 657.25
-  response: 7E805621E1B0A45
-- expected_values:
-    ESERIES_ACT_OUTPUT_SHFT_SPD: 842.5
-  response: 7E805621E1B0D2A
-- expected_values:
-    ESERIES_ACT_OUTPUT_SHFT_SPD: 934
-  response: 7E805621E1B0E98
-- expected_values:
-    ESERIES_ACT_OUTPUT_SHFT_SPD: 974
-  response: 7E805621E1B0F38
+    ESERIES_ACT_OUTPUT_SHFT_SPD: 1275.75
+  response: 7E805621E1B13EF
