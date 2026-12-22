@@ -4,11 +4,5 @@ test_cases:
     ESERIES_IAT_ALT2: 1
   response: 7E80462F40F29
 - expected_values:
-    ESERIES_IAT_ALT2: 2
-  response: 7E80462F40F2A
-- expected_values:
-    ESERIES_IAT_ALT2: 3
-  response: 7E80462F40F2B
-- expected_values:
-    ESERIES_IAT_ALT2: 4
-  response: 7E80462F40F2C
+    ESERIES_IAT_ALT2: 20
+  response: 7E80462F40F3C

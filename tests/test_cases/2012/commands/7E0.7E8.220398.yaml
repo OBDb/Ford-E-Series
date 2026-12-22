@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220398
 test_cases:
 - expected_values:
-    ESERIES_PCM_MISF_ACCEL_CYL6_NORM: 0.0625
-  response: '7E80462039804'
+    ESERIES_PCM_MISF_ACCEL_CYL6_NORM: 0
+  response: '7E80462039800'
 - expected_values:
-    ESERIES_PCM_MISF_ACCEL_CYL6_NORM: 0.60938
-  response: '7E80462039827'
+    ESERIES_PCM_MISF_ACCEL_CYL6_NORM: 0.6875
+  response: 7E8046203982C

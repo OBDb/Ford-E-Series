@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F443
 test_cases:
 - expected_values:
-    ESERIES_ENG_LOAD_ACT: 20.78431
-  response: 7E80562F4430035
+    ESERIES_ENG_LOAD_ACT: 15.68627
+  response: 7E80562F4430028
 - expected_values:
-    ESERIES_ENG_LOAD_ACT: 73.72549
-  response: 7E80562F44300BC
+    ESERIES_ENG_LOAD_ACT: 87.84314
+  response: 7E80562F44300E0

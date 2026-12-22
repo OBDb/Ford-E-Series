@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ESERIES_ETC_TRIM_LRN: 0.875
   response: 7E80562033801C0
+- expected_values:
+    ESERIES_ETC_TRIM_LRN: 1.05469
+  response: 7E805620338021C

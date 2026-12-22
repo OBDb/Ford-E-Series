@@ -4,8 +4,8 @@ test_cases:
     ESERIES_RUN_TIME: 2
   response: 7E80562F41F0002
 - expected_values:
-    ESERIES_RUN_TIME: 236
-  response: 7E80562F41F00EC
+    ESERIES_RUN_TIME: 246
+  response: 7E80562F41F00F6
 - expected_values:
-    ESERIES_RUN_TIME: 265
-  response: 7E80562F41F0109
+    ESERIES_RUN_TIME: 1038
+  response: 7E80562F41F040E

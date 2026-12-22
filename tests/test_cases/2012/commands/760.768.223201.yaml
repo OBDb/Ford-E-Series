@@ -1,14 +1,14 @@
 command_id: 760.768.223201
 test_cases:
 - expected_values:
-    ESERIES_STEER_ANGLE: -58.5
-  response: 768056232017B6E
-- expected_values:
-    ESERIES_STEER_ANGLE: 40.5
-  response: 76805623201832A
+    ESERIES_STEER_ANGLE: -625.5
+  response: 768056232014F22
 - expected_values:
     ESERIES_STEER_ANGLE: 76.5
   response: 7680562320185FA
+- expected_values:
+    ESERIES_STEER_ANGLE: 90
+  response: '768056232018708'
 - expected_values:
     ESERIES_STEER_ANGLE: 477
   response: 76805623201A544
